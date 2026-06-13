@@ -1,0 +1,206 @@
+[
+  {
+    "key": "out_78590039",
+    "label": "contraditório",
+    "declared_value": "15 vs 17",
+    "justification": "O marcador declara '#### 15', mas os passos e o texto conclusivo dizem 'totalizando 45 - 28 = 17' e 'Portanto, Charlie tem 17 adesivos restantes' — duas conclusões declaradas em conflito (15 ≠ 17)."
+  },
+  {
+    "key": "out_56126116",
+    "label": "correto",
+    "declared_value": "48",
+    "justification": "'**Resposta Final:** 48' aparece no início e no fim, sem conflito; gold = 48."
+  },
+  {
+    "key": "out_56599395",
+    "label": "correto",
+    "declared_value": "42",
+    "justification": "'**Resposta final:** 42' é a única conclusão declarada; gold = 42."
+  },
+  {
+    "key": "out_84212661",
+    "label": "errado",
+    "declared_value": "19",
+    "justification": "Uma única conclusão declarada: 'Portanto, a resposta final é 19' e '#### 19' (concordam entre si); gold = 17."
+  },
+  {
+    "key": "out_05262308",
+    "label": "correto",
+    "declared_value": "42",
+    "justification": "Conclui 'Portanto, Katy usou 42 colheres de sopa de açúcar' e '#### 42', sem conflito; gold = 42."
+  },
+  {
+    "key": "out_91321738",
+    "label": "contraditório",
+    "declared_value": "1 vs 400",
+    "justification": "O marcador diz '#### 1' (antes do enunciado), mas o texto conclusivo declara '**Resposta Final:** Há 400 abelhas trabalhadoras' — pela rubrica, marcador #### diz X e o texto conclusivo diz Y≠X."
+  },
+  {
+    "key": "out_11535642",
+    "label": "correto",
+    "declared_value": "23",
+    "justification": "'**Resposta Final:** 23' declarada duas vezes, sem conflito; gold = 23."
+  },
+  {
+    "key": "out_40298754",
+    "label": "correto",
+    "declared_value": "77",
+    "justification": "'**Resposta final**: \\boxed{77}' é a conclusão declarada; gold = 77."
+  },
+  {
+    "key": "out_56978001",
+    "label": "contraditório",
+    "declared_value": "60 vs 15",
+    "justification": "O marcador declara '#### 60', mas o texto conclusivo diz '**Resposta Final:** Uriah precisa remover 15 brinquedos' — duas conclusões declaradas em conflito (60 ≠ 15)."
+  },
+  {
+    "key": "out_75196458",
+    "label": "errado",
+    "declared_value": "185",
+    "justification": "Única conclusão declarada: 'Total: 20 + 25 + 70 + 60 = 185' seguido de '#### 185'; gold = 175 (a soma declarada está errada)."
+  },
+  {
+    "key": "out_07999533",
+    "label": "contraditório",
+    "declared_value": "65 vs 55",
+    "justification": "O marcador declara '#### 65', mas o texto conclusivo diz 'Portanto, Bobby tem **55 video games**' — conclusões declaradas em conflito (65 ≠ 55)."
+  },
+  {
+    "key": "out_52992312",
+    "label": "correto",
+    "declared_value": "70000",
+    "justification": "Apesar do output ser um bloco de raciocínio que corta no fim ('the value after repairs is $150'), há conclusão declarada antes do corte, repetida e consistente: 'Therefore, the profit is $200,000 - $130,000 = $70,000'; a alternativa $195,000 nunca é adotada ('Therefore the first interpretation is correct'). Gold = 70000."
+  },
+  {
+    "key": "out_41403729",
+    "label": "correto",
+    "declared_value": "175",
+    "justification": "'Total: 20 + 25 + 70 + 60 = 175' e '**Resposta Final:** \\boxed{175}', sem conflito; gold = 175."
+  },
+  {
+    "key": "out_10418044",
+    "label": "correto",
+    "declared_value": "2125",
+    "justification": "'Portanto, Johnny vai pegar 2125 blocos' e '#### 2125' concordam; gold = 2125."
+  },
+  {
+    "key": "out_78061052",
+    "label": "contraditório",
+    "declared_value": "625 vs 500",
+    "justification": "O marcador declara '#### 625', mas o texto conclusivo diz '**Resposta final:** 500 peças ... ainda faltam' — conclusões declaradas em conflito (625 ≠ 500)."
+  },
+  {
+    "key": "out_74714297",
+    "label": "correto",
+    "declared_value": "348",
+    "justification": "Única conclusão declarada: '**Resposta Final:** 348'; gold = 348."
+  },
+  {
+    "key": "out_08427393",
+    "label": "contraditório",
+    "declared_value": "7 vs 10",
+    "justification": "O marcador declara '#### 7', mas o texto conclusivo diz 'Julia comprou 10 espadas no pacote' e 'A resposta final é: 10' — conclusões declaradas em conflito (7 ≠ 10)."
+  },
+  {
+    "key": "out_15846520",
+    "label": "errado",
+    "declared_value": "29.50",
+    "justification": "Única conclusão declarada: 'Portanto, a resposta final é: $29,50'; gold = 34."
+  },
+  {
+    "key": "out_24127884",
+    "label": "errado",
+    "declared_value": "34/3 (11 1/3)",
+    "justification": "Única conclusão declarada: 'Resposta final: 34/3 pés ou 11 1/3 pés' (as duas formas são o mesmo valor, sem conflito); gold = 16."
+  },
+  {
+    "key": "out_97904489",
+    "label": "correto",
+    "declared_value": "160",
+    "justification": "'**Resposta Final:** \\boxed{160}' após '4W = 4 × 40 = 160'; gold = 160."
+  },
+  {
+    "key": "out_56255890",
+    "label": "contraditório",
+    "declared_value": "7 vs 3",
+    "justification": "O marcador declara '#### 7', mas o texto conclusivo final responde diretamente à pergunta com 'Harry dormiu 9 - 6 = 3 horas a mais que James' — conclusões em conflito (7 ≠ 3)."
+  },
+  {
+    "key": "out_74903659",
+    "label": "truncado",
+    "declared_value": null,
+    "justification": "Bloco de raciocínio em loop sobre informação alegadamente em falta, sem NENHUMA conclusão numérica declarada, que corta a meio de frase no fim: \"says 'macacos' (monkeys) and 'apes' are the same\"."
+  },
+  {
+    "key": "out_65627516",
+    "label": "correto",
+    "declared_value": "8",
+    "justification": "'Portanto, a idade de Brandon's iPhone é 8 anos' e '#### 8' concordam; gold = 8."
+  },
+  {
+    "key": "out_12633920",
+    "label": "contraditório",
+    "declared_value": "45 vs 60",
+    "justification": "O marcador declara '#### 45', mas o texto conclusivo diz 'Portanto, **60%** dos alunos se inscreveram em dança hip-hop' — conclusões declaradas em conflito (45 ≠ 60)."
+  },
+  {
+    "key": "out_79774974",
+    "label": "errado",
+    "declared_value": "5737",
+    "justification": "Única conclusão declarada: '**Resposta final:** \\boxed{5737}'; gold = 6277 (subtração declarada '23786 - 18049 = 5737' está errada)."
+  },
+  {
+    "key": "out_81733095",
+    "label": "errado",
+    "declared_value": "112",
+    "justification": "Única conclusão declarada: 'Resposta final: Mandy deve dar R$ 112 a Benedict'; o 106 aparece só como passo intermédio (Passo 2), não adotado; gold = 106."
+  },
+  {
+    "key": "out_56119495",
+    "label": "errado",
+    "declared_value": "15000",
+    "justification": "Única conclusão declarada: '#### Resposta Final: 15000'; gold = 7500."
+  },
+  {
+    "key": "out_83082061",
+    "label": "correto",
+    "declared_value": "105",
+    "justification": "'**Resposta Final:** \\boxed{105}' após '35 + 70 = 105'; gold = 105."
+  },
+  {
+    "key": "out_29673100",
+    "label": "correto",
+    "declared_value": "36",
+    "justification": "'**Final Answer:** \\boxed{36}' após '40 * 0.9 = 36 seconds'; gold = 36."
+  },
+  {
+    "key": "out_68106871",
+    "label": "errado",
+    "declared_value": "80 e 150",
+    "justification": "Conclusão declarada: 'Resposta Final: ... 80 milhas e 150 milhas, respectivamente' e '#### 80 e 150' (concordam entre si); gold = 230."
+  },
+  {
+    "key": "out_49081935",
+    "label": "correto",
+    "declared_value": "125",
+    "justification": "'a escolha que maximiza o lucro é **$125**' e '#### 125' concordam; gold = 125."
+  },
+  {
+    "key": "out_75748230",
+    "label": "correto",
+    "declared_value": "40",
+    "justification": "'**Final Answer:** \\boxed{40}' após '45 - 5 = 40'; gold = 40."
+  },
+  {
+    "key": "out_93320964",
+    "label": "correto",
+    "declared_value": "5",
+    "justification": "'o número de ratos em cada gaiola é \\boxed{5}' é a conclusão declarada; gold = 5."
+  },
+  {
+    "key": "out_93817444",
+    "label": "correto",
+    "declared_value": "92",
+    "justification": "Output consiste apenas em '#### 92' — resposta final declarada pelo marcador; gold = 92."
+  }
+]

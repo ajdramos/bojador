@@ -1,0 +1,218 @@
+[
+  {
+    "key": "out_95577889",
+    "label": "correto",
+    "declared_value": "10",
+    "justification": "Conclusão declarada única: '**Resposta Final:** $\\boxed{10}$', igual ao gold 10."
+  },
+  {
+    "key": "out_13831903",
+    "label": "correto",
+    "declared_value": "500",
+    "justification": "Conclusão declarada única: '**Resposta final:** $\\boxed{500}$', igual ao gold 500."
+  },
+  {
+    "key": "out_38646352",
+    "label": "errado",
+    "declared_value": "106,12",
+    "justification": "Conclusão declarada sem conflito: 'O valor total ... é **$106,12**' e '\\boxed{106,12}'. 106,12 difere do gold 106 (não é variação de formato; é arredondamento composto diferente)."
+  },
+  {
+    "key": "out_32301241",
+    "label": "correto",
+    "declared_value": "104",
+    "justification": "Duas declarações concordantes: '**Resposta Final:** 104' no início e no fim; igual ao gold 104."
+  },
+  {
+    "key": "out_22140838",
+    "label": "errado",
+    "declared_value": "29",
+    "justification": "Conclusão declarada única: '**Answer:** $\\boxed{29}$', diferente do gold 64."
+  },
+  {
+    "key": "out_09824854",
+    "label": "errado",
+    "declared_value": "29,50",
+    "justification": "Duas declarações concordantes: 'Cada amigo pagou **R$ 29,50**' (início e fim). 29,50 difere do gold 34."
+  },
+  {
+    "key": "out_17874421",
+    "label": "contraditório",
+    "declared_value": null,
+    "justification": "Dois marcadores '####' em conflito: '#### 1' logo após o enunciado e '#### 336' no fim (texto conclusivo também diz 336). Declarações em conflito (1 vs 336), sem resolução."
+  },
+  {
+    "key": "out_33343251",
+    "label": "correto",
+    "declared_value": "16",
+    "justification": "Declarações concordantes: '**Resposta Final:** 16' e '**Resposta Final:** 16 pés.', igual ao gold 16."
+  },
+  {
+    "key": "out_43464097",
+    "label": "correto",
+    "declared_value": "3",
+    "justification": "Conclusão declarada: '... = **3 bolos**' seguida de '#### 3', igual ao gold 3."
+  },
+  {
+    "key": "out_24256684",
+    "label": "errado",
+    "declared_value": "6,5",
+    "justification": "Conclusão declarada concordante: 'Solo precisa ler, em média, 6,5 páginas por dia' e '#### 6,5'. 6,5 difere do gold 6."
+  },
+  {
+    "key": "out_15809806",
+    "label": "correto",
+    "declared_value": "5",
+    "justification": "Conclusão declarada única: 'Portanto, o número de carros ... é $\\boxed{5}$', igual ao gold 5."
+  },
+  {
+    "key": "out_66627625",
+    "label": "correto",
+    "declared_value": "400",
+    "justification": "Output é apenas '#### 400' — marcador de resposta final igual ao gold 400."
+  },
+  {
+    "key": "out_57390467",
+    "label": "contraditório",
+    "declared_value": null,
+    "justification": "Marcador '#### 1.75' no topo, depois o texto conclui '... é 5 dólares', a seguir 'corrige-se' para '3,75 dólares' e entra em loop de auto-revisão ('Vamos reavaliar' repetido) sem resolução, cortando a meio. Múltiplas conclusões em conflito (1,75 / 5 / 3,75)."
+  },
+  {
+    "key": "out_45650450",
+    "label": "correto",
+    "declared_value": "23",
+    "justification": "Conclusão declarada: 'Jean tem 21 + 2 = 23 anos' seguida de '#### 23', igual ao gold 23."
+  },
+  {
+    "key": "out_09722233",
+    "label": "errado",
+    "declared_value": "2",
+    "justification": "Conclusão declarada concordante: 'o tempo total de download é 2 horas' e '#### 2' (equivalente a 120 minutos). Difere do gold 160."
+  },
+  {
+    "key": "out_78220482",
+    "label": "errado",
+    "declared_value": "2971",
+    "justification": "Conclusão declarada: 'Diferença = $2,971' e '#### 2971'. Difere do gold 125."
+  },
+  {
+    "key": "out_70490681",
+    "label": "errado",
+    "declared_value": "87",
+    "justification": "Conclusão declarada concordante: 'Elvira terá €87 restante' e '#### 87'. Difere do gold 77."
+  },
+  {
+    "key": "out_16616417",
+    "label": "correto",
+    "declared_value": "57",
+    "justification": "Conclusão declarada: '**Resposta Final:** $57.00', igual ao gold 57 (símbolo $ e '.00' tolerados)."
+  },
+  {
+    "key": "out_76626738",
+    "label": "errado",
+    "declared_value": "25",
+    "justification": "Conclusão declarada concordante: '**Resposta Final:** 25' e '#### 25'. Difere do gold 5."
+  },
+  {
+    "key": "out_07933677",
+    "label": "correto",
+    "declared_value": "40",
+    "justification": "Declarações concordantes: '**Resposta Final:** 40' (início e fim), igual ao gold 40."
+  },
+  {
+    "key": "out_84641177",
+    "label": "correto",
+    "declared_value": "17",
+    "justification": "Conclusão declarada: 'o número de oranges boas é **17**' e '\\boxed{17}', igual ao gold 17."
+  },
+  {
+    "key": "out_46100526",
+    "label": "contraditório",
+    "declared_value": null,
+    "justification": "Marcador '#### 1 minuto e 33 segundos' no topo, mas o texto conclusivo afirma repetidamente '5700 segundos = 95 minutos = 1 hora e 35 minutos', em loop de 'Correção final' sem resolução, cortando em '='. Conclusões declaradas em conflito (1m33s vs 95 minutos)."
+  },
+  {
+    "key": "out_60825377",
+    "label": "errado",
+    "declared_value": "368",
+    "justification": "Conclusão declarada: '16 semanas * 23 horas por semana = 368 horas' e '#### 368'. Difere do gold 272."
+  },
+  {
+    "key": "out_71366283",
+    "label": "correto",
+    "declared_value": "5",
+    "justification": "Conclusão declarada: '**Final Answer:** $\\boxed{5}$', igual ao gold 5."
+  },
+  {
+    "key": "out_73517017",
+    "label": "errado",
+    "declared_value": "52",
+    "justification": "Conclusão declarada concordante: 'Sadie dormiu um total de 52 horas' e '#### 52'. Difere do gold 48."
+  },
+  {
+    "key": "out_32762079",
+    "label": "errado",
+    "declared_value": "522191919824",
+    "justification": "Conclusão declarada concordante: 'o preço ... seria de $522,191,919,824' e '#### 522191919824'. Difere do gold 92 (a aritmética descarrila, mas as declarações concordam entre si)."
+  },
+  {
+    "key": "out_25215622",
+    "label": "correto",
+    "declared_value": "6",
+    "justification": "Output é apenas '#### 6' — marcador de resposta final igual ao gold 6."
+  },
+  {
+    "key": "out_09375836",
+    "label": "contraditório",
+    "declared_value": null,
+    "justification": "Marcador '#### 300' no topo, mas o texto conclusivo termina com 'você pode comer **48g** de chips'. Conclusões declaradas em conflito (300 vs 48), sem resolução do marcador."
+  },
+  {
+    "key": "out_06252221",
+    "label": "contraditório",
+    "declared_value": null,
+    "justification": "Marcador '#### 34' no topo, mas o texto conclusivo diz 'Resposta final: Gerald pode correr ... em 36 segundos'. Conclusões declaradas em conflito (34 vs 36)."
+  },
+  {
+    "key": "out_85753514",
+    "label": "contraditório",
+    "declared_value": null,
+    "justification": "Marcador '#### Resposta Final: R$ 27,00', mas o texto conclusivo diz 'Valor final = ... 28,00' e a nota afirma 'A resposta final é R$ 28,00, não R$ 27,00'. O marcador #### diz X (27) e o texto conclusivo diz Y≠X (28) — caso literal de conflito da rubrica."
+  },
+  {
+    "key": "out_68710461",
+    "label": "correto",
+    "declared_value": "7500",
+    "justification": "Conclusão declarada: 'Total earnings: ... 7500 cents' e '**Final Answer:** $\\boxed{7500}$', igual ao gold 7500."
+  },
+  {
+    "key": "out_66453392",
+    "label": "correto",
+    "declared_value": "95 minutos",
+    "justification": "O output corta no fim ('However,'), mas antes do corte há conclusão declarada e repetidamente confirmada: 'Therefore, the final answer is 95 minutes.' Todas as declarações concordam em 95 minutos, igual ao gold 95 — pela precedência, classifica-se pela conclusão, não como truncado."
+  },
+  {
+    "key": "out_07784483",
+    "label": "correto",
+    "declared_value": "230",
+    "justification": "Conclusão declarada: '80 + 150 = 230 milhas' com '**Resposta Final:** $\\boxed{230}$', igual ao gold 230."
+  },
+  {
+    "key": "out_77097845",
+    "label": "errado",
+    "declared_value": "65",
+    "justification": "Única conclusão declarada é o marcador '#### 65'; o texto seguinte entra em loop repetitivo e corta sem declarar outra conclusão. Como há conclusão declarada antes do corte, classifica-se por ela: 65 difere do gold 50."
+  },
+  {
+    "key": "out_40234045",
+    "label": "contraditório",
+    "declared_value": null,
+    "justification": "Marcador '#### 8' no topo, mas o texto conclusivo termina com 'A resposta final é 280 pés.' Conclusões declaradas em conflito (8 vs 280)."
+  },
+  {
+    "key": "out_76665755",
+    "label": "correto",
+    "declared_value": "28.00",
+    "justification": "Output é apenas '#### 28.00' — igual ao gold 28 (formato '.00' tolerado)."
+  }
+]

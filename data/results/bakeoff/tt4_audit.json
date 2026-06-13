@@ -1,0 +1,12 @@
+{
+  "ok": true,
+  "n_train": 180,
+  "adapter_hashes": {
+    "s6-s11": "baf33614e302962a",
+    "s6-s12": "17d26b7e91aff137",
+    "s6-s13": "8793cefd0759537c",
+    "joint-s11": "e0f940cd5b8de66b",
+    "joint-s12": "6ec6007f0485d027",
+    "joint-s13": "f1ff4537f787a0a2"
+  }
+}

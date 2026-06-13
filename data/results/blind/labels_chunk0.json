@@ -1,0 +1,218 @@
+[
+  {
+    "key": "out_72569631",
+    "label": "errado",
+    "declared_value": "4",
+    "justification": "Conclusão única declarada: 'Freda usou 4 tomates' e marcador '#### 4'. Gold é 12; 4 ≠ 12 e as declarações concordam entre si."
+  },
+  {
+    "key": "out_05032582",
+    "label": "correto",
+    "declared_value": "16",
+    "justification": "'#### Resposta Final: Cynthia gastará **$16,00**' — gold 16 adotado como conclusão declarada ($16,00 = 16 com símbolo e decimal)."
+  },
+  {
+    "key": "out_91536852",
+    "label": "correto",
+    "declared_value": "6",
+    "justification": "'**Resposta Final:** 6' declarado duas vezes (início e fim), igual ao gold 6, sem conflito."
+  },
+  {
+    "key": "out_20399018",
+    "label": "correto",
+    "declared_value": "8",
+    "justification": "'**Final Answer:** $\\boxed{8}$' — gold 8 adotado como conclusão declarada."
+  },
+  {
+    "key": "out_08302983",
+    "label": "contraditório",
+    "declared_value": null,
+    "justification": "Conclusões em conflito: Passo 5 declara 'Valor da Parcela = 255', depois 'corrige-se' para 'parcela real sendo $249.90 por mês' (Passo 9), e o marcador final diz '#### 765' — três valores para a pergunta (pagamento mensal) sem resolução clara."
+  },
+  {
+    "key": "out_06480894",
+    "label": "errado",
+    "declared_value": "120",
+    "justification": "O output é apenas '120', uma resposta final declarada única; gold é 160, logo errado."
+  },
+  {
+    "key": "out_53241552",
+    "label": "truncado",
+    "declared_value": null,
+    "justification": "Deliberação longa em loop que corta a meio de frase ('So if the first time it rang four times, the second') sem nenhuma conclusão numérica declarada antes do corte."
+  },
+  {
+    "key": "out_78592782",
+    "label": "truncado",
+    "declared_value": null,
+    "justification": "Loop de auto-revisão ('Correção final: A análise anterior foi incorreta. Reavaliando...') que corta a meio do cálculo ('2 aulas de 2 horas') sem nenhuma conclusão declarada para a pergunta (horas no semestre)."
+  },
+  {
+    "key": "out_38870700",
+    "label": "correto",
+    "declared_value": "3",
+    "justification": "'**Resposta final:** $\\boxed{3}$' — gold 3 adotado como conclusão declarada."
+  },
+  {
+    "key": "out_48530762",
+    "label": "correto",
+    "declared_value": "280",
+    "justification": "Output é apenas '#### 280', marcador de resposta final igual ao gold 280."
+  },
+  {
+    "key": "out_77457446",
+    "label": "correto",
+    "declared_value": "17",
+    "justification": "'**Final Answer:** $\\boxed{17}$' — gold 17 adotado como conclusão declarada."
+  },
+  {
+    "key": "out_60241505",
+    "label": "errado",
+    "declared_value": "800",
+    "justification": "'#### 800' e '\\boxed{800}' concordam entre si; gold é 160, logo conclusão única errada."
+  },
+  {
+    "key": "out_10986393",
+    "label": "correto",
+    "declared_value": "50",
+    "justification": "'**Final Answer:** $\\boxed{50}$' — gold 50 adotado como conclusão declarada."
+  },
+  {
+    "key": "out_12175294",
+    "label": "contraditório",
+    "declared_value": null,
+    "justification": "Marcador inicial '#### 44' conflitua com o texto conclusivo '**Resposta Final:** Meredith gastou 104 horas' — duas conclusões declaradas em conflito (44 ≠ 104)."
+  },
+  {
+    "key": "out_19361589",
+    "label": "correto",
+    "declared_value": "12",
+    "justification": "'Freda usou 12 tomates' e '**Resposta final:** $\\boxed{12}$' concordam e igualam o gold 12."
+  },
+  {
+    "key": "out_71924865",
+    "label": "correto",
+    "declared_value": "60",
+    "justification": "'**Resposta Final:** 60%' declarado duas vezes; 60% = gold 60 (tolerância a símbolo %)."
+  },
+  {
+    "key": "out_20246633",
+    "label": "sem_resposta",
+    "declared_value": null,
+    "justification": "Pedido de esclarecimento ('Você pode me ajudar a esclarecer o que está sendo perguntado?') — termina completo, sem nenhuma conclusão numérica declarada."
+  },
+  {
+    "key": "out_06655764",
+    "label": "errado",
+    "declared_value": "14,5",
+    "justification": "'Portanto, o alarme tocou 14,5 vezes no total' e '#### 14,5' concordam entre si; gold é 22, logo conclusão única errada."
+  },
+  {
+    "key": "out_58202938",
+    "label": "contraditório",
+    "declared_value": null,
+    "justification": "Marcador '#### 18' conflitua com o texto conclusivo 'Resposta final: Siobhan tem 23 joias' — duas conclusões declaradas em conflito (18 ≠ 23)."
+  },
+  {
+    "key": "out_13076910",
+    "label": "correto",
+    "declared_value": "48",
+    "justification": "'**Resposta Final:** 48' declarado duas vezes, igual ao gold 48, sem conflito."
+  },
+  {
+    "key": "out_66662562",
+    "label": "correto",
+    "declared_value": "6277",
+    "justification": "'o número de crianças na cidade de Soda é 6277' e '#### 6277' concordam e igualam o gold 6277."
+  },
+  {
+    "key": "out_76910239",
+    "label": "correto",
+    "declared_value": "1400",
+    "justification": "Apesar do hedging inicial, conclui 'o zoológico precisaria de 1400 bananas' e '#### 1400' — gold 1400 adotado como conclusão declarada."
+  },
+  {
+    "key": "out_45909953",
+    "label": "correto",
+    "declared_value": "64",
+    "justification": "'Kylar precisa pagar $64 por 16 óculos' e '#### 64' concordam e igualam o gold 64."
+  },
+  {
+    "key": "out_28816302",
+    "label": "correto",
+    "declared_value": "16",
+    "justification": "'**Resposta Final:** $16,00' — gold 16 adotado como conclusão declarada."
+  },
+  {
+    "key": "out_47000147",
+    "label": "contraditório",
+    "declared_value": null,
+    "justification": "Marcador inicial '#### 8' conflitua com a conclusão final 'O número de ratos por cage é r = 5' e '#### 5' — duas conclusões declaradas em conflito (8 ≠ 5)."
+  },
+  {
+    "key": "out_29962626",
+    "label": "contraditório",
+    "declared_value": null,
+    "justification": "Marcador inicial '#### 54.00' conflitua com o texto conclusivo '**Resposta Final:** $57.00' — duas conclusões declaradas em conflito (54 ≠ 57)."
+  },
+  {
+    "key": "out_62492024",
+    "label": "errado",
+    "declared_value": "54",
+    "justification": "'o número total de french fries no pacote quando Dave o comprou era 54' e '#### 54' concordam entre si; gold é 48, logo conclusão única errada."
+  },
+  {
+    "key": "out_49982352",
+    "label": "contraditório",
+    "declared_value": null,
+    "justification": "Marcador inicial '#### 30' conflitua com o texto conclusivo 'o número de patos ... é **6**' — duas conclusões declaradas em conflito (30 ≠ 6)."
+  },
+  {
+    "key": "out_27643310",
+    "label": "correto",
+    "declared_value": "105",
+    "justification": "Conclusão declarada '#### 35 + 70 = 105' (consistente com a Resposta Final '35 ... e 70 ...'); o total 105 iguala o gold 105."
+  },
+  {
+    "key": "out_78248519",
+    "label": "correto",
+    "declared_value": "255",
+    "justification": "'Shiela pagará **$255** por mês' e '$\\boxed{255}$' concordam e igualam o gold 255."
+  },
+  {
+    "key": "out_42164119",
+    "label": "correto",
+    "declared_value": "48",
+    "justification": "'**Resposta Final:** 48' declarado no início e no fim; as correções intermédias ('Correção: ... 18 fritas') resolvem-se na mesma conclusão 48 = gold, sem conflito entre declarações finais."
+  },
+  {
+    "key": "out_87366946",
+    "label": "errado",
+    "declared_value": "115000",
+    "justification": "'#### Resposta Final: $115.000' — conclusão única declarada; gold é 70000, logo errado."
+  },
+  {
+    "key": "out_89686414",
+    "label": "correto",
+    "declared_value": "2125",
+    "justification": "'500 + 1500 + 125 = 2125' adotado como '**Final Answer:** $\\boxed{2125}$', igual ao gold 2125."
+  },
+  {
+    "key": "out_73960310",
+    "label": "correto",
+    "declared_value": "15",
+    "justification": "Output é apenas '#### 15', marcador de resposta final igual ao gold 15."
+  },
+  {
+    "key": "out_75893910",
+    "label": "contraditório",
+    "declared_value": null,
+    "justification": "Marcador inicial '#### 1' conflitua com o texto conclusivo '**Resposta Final:** O mecânico ganhou $40 a mais em quarta-feira' — duas conclusões declaradas em conflito (1 ≠ 40)."
+  },
+  {
+    "key": "out_42110478",
+    "label": "errado",
+    "declared_value": "24",
+    "justification": "'a idade de Jean é 22 + 2 = 24' adotado como '**Resposta Final:** $\\boxed{24}$'; gold é 23, logo conclusão única errada."
+  }
+]

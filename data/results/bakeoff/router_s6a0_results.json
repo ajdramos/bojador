@@ -1,0 +1,108 @@
+{
+  "n": 150,
+  "a0": 0.84,
+  "a2_uniform": 0.9533333333333334,
+  "s6_fails": 0,
+  "policies": {
+    "S6-a0_k10": {
+      "acc": 0.86,
+      "rescues": 3,
+      "regressions": 0
+    },
+    "len-A0 (maior=escala)_k10": {
+      "acc": 0.8533333333333334,
+      "rescues": 2,
+      "regressions": 0
+    },
+    "trunc/parse-A0_k10": {
+      "acc": 0.853,
+      "rescues": 2.15,
+      "regressions": 0.2
+    },
+    "random_k10": {
+      "acc_mean": 0.8475266666666667,
+      "q05": 0.84,
+      "q95": 0.86
+    },
+    "S6-a0_k20": {
+      "acc": 0.865,
+      "rescues": 3.8,
+      "regressions": 0.05
+    },
+    "len-A0 (maior=escala)_k20": {
+      "acc": 0.8533333333333334,
+      "rescues": 3,
+      "regressions": 1
+    },
+    "trunc/parse-A0_k20": {
+      "acc": 0.8606666666666666,
+      "rescues": 3.45,
+      "regressions": 0.35
+    },
+    "random_k20": {
+      "acc_mean": 0.8550466666666667,
+      "q05": 0.84,
+      "q95": 0.8733333333333333
+    },
+    "S6-a0_k24": {
+      "acc": 0.8673333333333333,
+      "rescues": 4.2,
+      "regressions": 0.1
+    },
+    "len-A0 (maior=escala)_k24": {
+      "acc": 0.86,
+      "rescues": 4,
+      "regressions": 1
+    },
+    "trunc/parse-A0_k24": {
+      "acc": 0.864,
+      "rescues": 3.95,
+      "regressions": 0.35
+    },
+    "random_k24": {
+      "acc_mean": 0.85836,
+      "q05": 0.84,
+      "q95": 0.8733333333333333
+    },
+    "S6-a0_k30": {
+      "acc": 0.8733333333333333,
+      "rescues": 5.1,
+      "regressions": 0.1
+    },
+    "len-A0 (maior=escala)_k30": {
+      "acc": 0.8666666666666667,
+      "rescues": 5,
+      "regressions": 1
+    },
+    "trunc/parse-A0_k30": {
+      "acc": 0.8656666666666666,
+      "rescues": 4.4,
+      "regressions": 0.55
+    },
+    "random_k30": {
+      "acc_mean": 0.86293,
+      "q05": 0.8466666666666667,
+      "q95": 0.88
+    },
+    "S6-a0_k40": {
+      "acc": 0.8783333333333333,
+      "rescues": 5.95,
+      "regressions": 0.2
+    },
+    "len-A0 (maior=escala)_k40": {
+      "acc": 0.8733333333333333,
+      "rescues": 6,
+      "regressions": 1
+    },
+    "trunc/parse-A0_k40": {
+      "acc": 0.8723333333333333,
+      "rescues": 5.4,
+      "regressions": 0.55
+    },
+    "random_k40": {
+      "acc_mean": 0.8704966666666667,
+      "q05": 0.8533333333333334,
+      "q95": 0.8933333333333333
+    }
+  }
+}

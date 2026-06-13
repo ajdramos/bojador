@@ -1,0 +1,39 @@
+__pycache__/
+*.pyc
+.venv/
+data/results/*.json
+data/floor/*.jsonl
+data/train/*.jsonl
+adapters/
+*.gguf
+.DS_Store
+
+# Claude Code local settings
+.claude/settings.local.json
+data/results/*.log
+data/train/mlx/
+data/train/*_items.json
+.venv-mlxtune/
+
+# bake-off: artefactos versionados (exigência de auditoria do Codex)
+!data/results/bakeoff/
+!data/results/bakeoff/*.json
+
+# salvaguarda: datasets de treino pequenos versionados (2026-06-13)
+!data/train/*.jsonl
+
+# splits exatos do experimento de mecanismo (auditoria final)
+!data/train/mlx_tt4_s6_9/
+!data/train/mlx_tt4_s6_9/*.jsonl
+!data/train/mlx_tt4_joint_9/
+!data/train/mlx_tt4_joint_9/*.jsonl
+
+!figures/
+!figures/*.png
+!release/
+release/*.tar.gz
+
+# pacote público de reprodução (GO de publicação, 3 ações mecânicas)
+!data/results/blind/
+!data/results/blind/*.json
+!data/results/floor_gsm8k_paired_tt2.jsonl

@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bojador: confidence reporting for small language models</title>
+<meta name="description" content="A small language model that reports confidence you can act on, and spends compute only where it pays. On a laptop.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Bojador">
+<meta property="og:description" content="A small language model that reports confidence you can act on, and spends compute only where it pays. On a laptop.">
+<meta property="og:url" content="https://bojador.dev/">
+<meta property="og:image" content="https://bojador.dev/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Bojador">
+<meta name="twitter:description" content="A small language model that reports confidence you can act on, and spends compute only where it pays. On a laptop.">
+<meta name="twitter:image" content="https://bojador.dev/og.png">
+<style>
+  :root {
+    --ink: #2a241d;
+    --paper: #faf5ea;
+    --muted: #574e40;          /* escurecido: >= 4.5:1 sobre o papel (WCAG AA) */
+    --rule: #cdc1ad;
+    --link: #883a2d;
+    --measure: 38rem;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --ink: #e9dfce; --paper: #19150f; --muted: #b3a691;
+      --rule: #3a3120; --link: #e3a786;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+    font-size: clamp(1.06rem, 0.94rem + 0.55vw, 1.2rem);
+    line-height: 1.68;
+    font-feature-settings: "liga" 1, "onum" 1, "kern" 1;
+    font-kerning: normal;
+  }
+  main { max-width: var(--measure); margin: 0 auto; padding: clamp(3rem, 9vh, 7rem) 1.5rem 14vh; }
+
+  h1 {
+    font-weight: 600;
+    font-size: clamp(2.1rem, 1.4rem + 3.4vw, 3rem);
+    text-align: center;
+    margin: 0;
+    letter-spacing: 0.005em;
+  }
+  .sub {
+    text-align: center; font-style: italic; color: var(--muted);
+    font-size: 1.05em; line-height: 1.5;
+    max-width: 28rem; margin: 0.6rem auto 0;
+  }
+
+  .orn { text-align: center; color: var(--rule); margin: 2.4rem 0; font-size: 1.3rem; line-height: 1; }
+  .orn::before { content: "❧"; color: var(--muted); }
+
+  p { margin: 0 0 1.2rem; text-align: justify; hyphens: auto; }
+
+  .lede { font-size: 1.16em; }
+  .lede::first-letter {
+    float: left; font-size: 3.4em; line-height: 0.82;
+    padding: 0.06em 0.1em 0 0; color: var(--link); font-weight: 600;
+  }
+  .smallcaps { font-variant: small-caps; letter-spacing: 0.03em; }
+
+  /* cabeçalhos de secção: SEMÂNTICOS (h2), com aparência de etiqueta */
+  h2.label {
+    font-variant: small-caps; letter-spacing: 0.12em; font-weight: 400;
+    font-size: 0.95em; color: var(--muted); text-align: center;
+    margin: 2.6rem 0 1rem;
+  }
+
+  .finding { display: grid; grid-template-columns: 2.4rem 1fr; column-gap: 0.6rem; margin: 0 0 1.2rem; }
+  .finding .num {
+    font-variant: small-caps; font-size: 1.4rem; color: var(--link);
+    text-align: right; line-height: 1.4;
+  }
+  .finding p { margin: 0; }
+
+  .caveat { color: var(--muted); font-size: 0.98em; }
+
+  ul.links { list-style: none; padding: 0; margin: 0; text-align: center; }
+  ul.links li { margin: 0.5rem 0; }
+  .forthcoming { color: var(--muted); }
+  .nums { font-variant-numeric: oldstyle-nums; }
+
+  a { color: var(--link); text-decoration: none; border-bottom: 1px solid color-mix(in srgb, var(--link) 35%, transparent); transition: border-color .15s; }
+  a:hover { border-bottom-color: var(--link); }
+  a:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; border-radius: 2px; }
+
+  blockquote {
+    margin: 3.4rem 0 0; padding: 0; text-align: center;
+    font-style: italic; color: var(--muted); line-height: 1.55;
+  }
+  blockquote cite {
+    display: block; font-style: normal; font-variant: small-caps;
+    letter-spacing: 0.1em; font-size: 0.82em; margin-top: 0.7rem;
+  }
+  footer {
+    text-align: center; color: var(--muted);
+    font-size: 0.86em; margin-top: 3.2rem; line-height: 1.7;
+  }
+  footer a { color: var(--muted); }
+
+  /* respeitar quem reduz movimento */
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    a { transition: none; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>Bojador</h1>
+  <p class="sub">A small language model that reports confidence you can act on,
+  and spends its thinking only where that pays. On a laptop.</p>
+
+  <div class="orn" role="presentation" aria-hidden="true"></div>
+
+  <p class="lede"><span class="smallcaps">A three-billion-parameter</span> model
+  runs on your laptop in seconds and costs nothing to ask. Two things stop
+  people from trusting it. It spreads its one scarce resource, thinking, evenly
+  over easy and hard questions alike. And when it is wrong, it sounds every bit
+  as sure as when it is right.</p>
+
+  <p>Bojador is a small study of two fixes for one such model, SmolLM3-3B. Each
+  was measured against a yardstick fixed before the experiment ran, then picked
+  apart by a second machine acting as a hostile reviewer. Everything here
+  reproduces to the hash.</p>
+
+  <h2 class="label">What was found</h2>
+
+  <div class="finding">
+    <div class="num" aria-hidden="true">i</div>
+    <p>It can spend its thinking only where thinking pays. Answer a question
+    twice, cheaply; if the two tries agree, stop there. Only when they disagree
+    does it sample several more times and vote. On grade-school math that holds
+    the accuracy of voting on everything while using about
+    <span class="nums">47%</span> of the tokens, checked with a non-inferiority
+    test fixed in advance rather than cherry-picked.</p>
+  </div>
+
+  <div class="finding">
+    <div class="num" aria-hidden="true">ii</div>
+    <p>It can be taught to say when it is unsure. A small adapter gets the model
+    to put a number on its confidence that genuinely tracks whether it is about
+    to be wrong: <span class="nums">AUROC ≈ 0.87</span>, where the most you can
+    wring from the raw signal is about <span class="nums">0.75</span>. The
+    adapter never touches the answers, and the result held up on data it had not
+    seen.</p>
+  </div>
+
+  <p class="caveat">Two things did not work, and they sit here in the same size
+  type as the wins. A calibration claim failed to hold up across three separate
+  goes. An edge I hoped would carry over to other domains did not. None of this
+  is a leaderboard entry. It is a recipe, an evaluation suite anyone can run, and
+  a fairly drawn map of where the thing works and where it stops.</p>
+
+  <div class="orn" role="presentation" aria-hidden="true"></div>
+
+  <h2 class="label">Read it · run it</h2>
+  <ul class="links">
+    <li><a href="https://github.com/ajdramos/bojador">Code &amp; full lab log</a></li>
+    <li><a href="bojador.pdf">Paper (PDF)</a></li>
+    <li><a href="https://huggingface.co/ajdramos/bojador-reporter-smollm3-3b">Model on Hugging Face</a></li>
+  </ul>
+
+  <blockquote lang="pt">
+    “Quem quer passar além do Bojador<br>tem que passar além da dor.”
+    <cite>Fernando Pessoa · Mar Português</cite>
+  </blockquote>
+
+  <footer>
+    André Ramos · <a href="mailto:hello@bojador.dev">hello@bojador.dev</a><br>
+    <a href="https://github.com/ajdramos" rel="me">GitHub</a> ·
+    <a href="https://x.com/bojadordev" rel="me">X</a> ·
+    <a href="https://www.linkedin.com/in/ajdramos/" rel="me">LinkedIn</a><br>
+    code Apache 2.0 · paper CC BY 4.0 · <span class="nums">2026</span>
+  </footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,11 @@
+# Versões EXATAS dos resultados finais (auditoria 2026-06-12).
+mlx-lm==0.31.3
+datasets==5.0.0
+matplotlib==3.11.0
+numpy==2.4.6
+pyyaml==6.0.3
+# Modelo (revisão imutável usada em TODOS os resultados):
+#   mlx-community/SmolLM3-3B-8bit @ 316f091e34982bc6eaf7f6cc1db82bdb77ac2103
+# Datasets: allenai/ai2_arc, Rowan/hellaswag (fingerprint HS no
+#   tt4_final/sample_frozen.json: 71a62ba9d49be089), GSM8K test.jsonl
+#   (openai/grade-school-math, hash no MANIFEST.sha256).

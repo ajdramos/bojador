@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+title: "Bojador: faithful confidence reporting and selective compute for small models"
+message: "If you use this work, please cite it."
+type: software
+authors:
+  - given-names: André
+    family-names: Ramos
+repository-code: "https://github.com/ajdramos/bojador"
+url: "https://bojador.dev"
+license: Apache-2.0
+date-released: "2026-06-13"
+keywords:
+  - confidence estimation
+  - calibration
+  - selective prediction
+  - small language models
+  - test-time compute
